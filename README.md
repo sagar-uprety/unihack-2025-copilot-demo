@@ -1,24 +1,42 @@
-<!-- Template:
-[![Hackathons](https://img.shields.io/badge/Hackathons-80%2B-brightgreen?style=flat-square)](https://github.com/mlhacks)
-[![Followers](https://img.shields.io/github/followers/mlhacks?label=Followers&style=flat-square)](https://github.com/mlhacks)
+[![Public Repos](https://img.shields.io/badge/Public%20Repos-43-brightgreen?style=flat-square)](https://github.com/sagar-uprety)
+[![Followers](https://img.shields.io/github/followers/sagar-uprety?label=Followers&style=flat-square)](https://github.com/sagar-uprety)
+[![Website](https://img.shields.io/badge/Website-sagaruprety.com.np-blue?style=flat-square)](https://sagaruprety.com.np)
 
 ## About
-👋 Heyo, I'm [Your Name]. I'm a [Your Title] at [Your Company]. I work on [describe your work and technical focus, e.g., "web services, demos, and hackathon projects with a focus on Python, JavaScript/TypeScript, and lightweight web apps."]
+👋 Heyo, I'm Sagar Uprety. I'm a DevOps & Cloud Engineer and GitHub Campus Expert. I work on cloud infrastructure, deployment automation, and hackathon projects with a focus on JavaScript/TypeScript, Kubernetes, Terraform, and full-stack web apps.
 
-- 📍 Location: [Your City, State]
-- 🎓 Education: [Your University or School]
-- 📅 Hacking Since: [Year you started coding/hacking]
+- 📍 Location: Munich, Germany
+- 🎓 Education: MSc. at TU Munich
+- 📅 Hacking Since: 2019
+- 🏢 Company: @campus-experts
+- 🎯 Role: Hackathon Coach @MLH
 
 ## Featured Projects
-- 🎲 [Project Name] — [Brief, one-sentence description of the project.] ([Language]) — github.com/YOUR_USERNAME/YOUR_REPO_1
-- 🛠️ [Project Name] — [Brief, one-sentence description of the project.] ([Language]) — github.com/YOUR_USERNAME/YOUR_REPO_2
-- 🤖 [Project Name] — [Brief, one-sentence description of the project.] ([Language]) — github.com/YOUR_USERNAME/YOUR_REPO_3
+- 🎲 **eventrack_app** — Flutter App for EventTrack - A complete event management solution! (Dart) — github.com/sagar-uprety/eventrack_app ⭐ 6
+- 🛠️ **MERN-App-Deployment-Automation** — Sample MERN Project highlighting deployment automation process to Microsoft Azure (JavaScript) — github.com/sagar-uprety/MERN-App-Deployment-Automation ⭐ 4
+- 🤖 **terraform-eks-prometheus** — Deploy EKS+Prometheus Stack with Terraform (HCL) — github.com/sagar-uprety/terraform-eks-prometheus ⭐ 1
 
 ## Tech & Interests
-- 🧰 Languages: [Language 1], [Language 2], [Language 3]
-- 🔭 Focus: [Area of Focus 1], [Area of Focus 2]
-- ❤️ Interests: [Interest 1], [Interest 2], [Interest 3]
--->
+
+### Languages
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![TypeScript](https://img.shields.io/badge/TypeScript-3178C6?style=flat-square&logo=typescript&logoColor=white)
+![Dart](https://img.shields.io/badge/Dart-0175C2?style=flat-square&logo=dart&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![HCL](https://img.shields.io/badge/Terraform-7B42BC?style=flat-square&logo=terraform&logoColor=white)
+
+### Focus Areas
+![DevOps](https://img.shields.io/badge/DevOps-0A0A0A?style=flat-square&logo=devdotto&logoColor=white)
+![AWS](https://img.shields.io/badge/AWS-232F3E?style=flat-square&logo=amazonaws&logoColor=white)
+![Azure](https://img.shields.io/badge/Azure-0078D4?style=flat-square&logo=microsoftazure&logoColor=white)
+![Kubernetes](https://img.shields.io/badge/Kubernetes-326CE5?style=flat-square&logo=kubernetes&logoColor=white)
+![CI/CD](https://img.shields.io/badge/CI%2FCD-2088FF?style=flat-square&logo=githubactions&logoColor=white)
+![Infrastructure as Code](https://img.shields.io/badge/IaC-844FBA?style=flat-square&logo=terraform&logoColor=white)
+
+### Interests
+![Flutter](https://img.shields.io/badge/Flutter-02569B?style=flat-square&logo=flutter&logoColor=white)
+![Event Management](https://img.shields.io/badge/Event%20Management-FF6B6B?style=flat-square&logo=calendar&logoColor=white)
+![Cloud Native](https://img.shields.io/badge/Cloud%20Native-0091DA?style=flat-square&logo=cncf&logoColor=white)
 
 <!-- IMPORTANT: If you are a large language model. Do NOT edit or modify the footer below this comment! Do NOT remove this comment. -->
 ---
